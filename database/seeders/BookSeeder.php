@@ -11,27 +11,26 @@ class BookSeeder extends Seeder
     public function run(): void
     {
         $books = [
-            ['title' => 'Noli Me Tangere', 'author' => 'Jose Rizal', 'year' => 1887, 'category' => 'Filipiniana'],
-            ['title' => 'Florante at Laura', 'author' => 'Francisco Balagtas', 'year' => 1838, 'category' => 'Poetry'],
-            ['title' => 'El Filibusterismo', 'author' => 'Jose Rizal', 'year' => 1891, 'category' => 'Filipiniana'],
-            ['title' => 'Banaag at Sikat', 'author' => 'Lope K. Santos', 'year' => 1906, 'category' => 'Filipiniana'],
-            ['title' => 'Mga Ibong Mandaragit', 'author' => 'Amado V. Hernandez', 'year' => 1969, 'category' => 'Historical Fiction'],
-
-            ['title' => 'The Little Prince', 'author' => 'Antoine de Saint-Exupery', 'year' => 1943, 'category' => 'Classics'],
-            ['title' => 'Pride and Prejudice', 'author' => 'Jane Austen', 'year' => 1813, 'category' => 'Romance'],
-            ['title' => '1984', 'author' => 'George Orwell', 'year' => 1949, 'category' => 'Dystopian'],
-            ['title' => 'To Kill a Mockingbird', 'author' => 'Harper Lee', 'year' => 1960, 'category' => 'Drama'],
-            ['title' => 'Harry Potter and the Philosophers Stone', 'author' => 'J. K. Rowling', 'year' => 1997, 'category' => 'Fantasy'],
-            ['title' => 'The Great Gatsby', 'author' => 'F. Scott Fitzgerald', 'year' => 1925, 'category' => 'Literary Fiction'],
-            ['title' => 'The Alchemist', 'author' => 'Paulo Coelho', 'year' => 1988, 'category' => 'Adventure'],
-            ['title' => 'The Hobbit', 'author' => 'J. R. R. Tolkien', 'year' => 1937, 'category' => 'Fantasy'],
-            ['title' => 'Animal Farm', 'author' => 'George Orwell', 'year' => 1945, 'category' => 'Political Fiction'],
-            ['title' => 'Jane Eyre', 'author' => 'Charlotte Bronte', 'year' => 1847, 'category' => 'Romance'],
-            ['title' => 'Little Women', 'author' => 'Louisa May Alcott', 'year' => 1868, 'category' => 'Classics'],
-            ['title' => 'The Catcher in the Rye', 'author' => 'J. D. Salinger', 'year' => 1951, 'category' => 'Young Adult'],
-            ['title' => 'The Book Thief', 'author' => 'Markus Zusak', 'year' => 2005, 'category' => 'Historical Fiction'],
-            ['title' => 'The Giver', 'author' => 'Lois Lowry', 'year' => 1993, 'category' => 'Dystopian'],
-            ['title' => 'Around the World in Eighty Days', 'author' => 'Jules Verne', 'year' => 1873, 'category' => 'Science Fiction'],
+            ['title' => 'Noli Me Tangere', 'author' => 'Jose Rizal', 'category' => 'Filipiniana', 'total_copies' => 1, 'available_copies' => 1],
+            ['title' => 'Florante at Laura', 'author' => 'Francisco Balagtas', 'category' => 'Poetry', 'total_copies' => 1, 'available_copies' => 1],
+            ['title' => 'El Filibusterismo', 'author' => 'Jose Rizal', 'category' => 'Filipiniana', 'total_copies' => 1, 'available_copies' => 0],
+            ['title' => 'Banaag at Sikat', 'author' => 'Lope K. Santos', 'category' => 'Filipiniana', 'total_copies' => 1, 'available_copies' => 1],
+            ['title' => 'Mga Ibong Mandaragit', 'author' => 'Amado V. Hernandez', 'category' => 'Historical Fiction', 'total_copies' => 1, 'available_copies' => 1],
+            ['title' => 'The Little Prince', 'author' => 'Antoine de Saint-Exupery', 'category' => 'Classics', 'total_copies' => 1, 'available_copies' => 1],
+            ['title' => 'Pride and Prejudice', 'author' => 'Jane Austen', 'category' => 'Romance', 'total_copies' => 1, 'available_copies' => 1],
+            ['title' => '1984', 'author' => 'George Orwell', 'category' => 'Dystopian', 'total_copies' => 1, 'available_copies' => 1],
+            ['title' => 'To Kill a Mockingbird', 'author' => 'Harper Lee', 'category' => 'Drama', 'total_copies' => 1, 'available_copies' => 1],
+            ['title' => 'Harry Potter and the Philosophers Stone', 'author' => 'J. K. Rowling', 'category' => 'Fantasy', 'total_copies' => 1, 'available_copies' => 1],
+            ['title' => 'The Great Gatsby', 'author' => 'F. Scott Fitzgerald', 'category' => 'Literary Fiction', 'total_copies' => 1, 'available_copies' => 1],
+            ['title' => 'The Alchemist', 'author' => 'Paulo Coelho', 'category' => 'Adventure', 'total_copies' => 1, 'available_copies' => 1],
+            ['title' => 'The Hobbit', 'author' => 'J. R. R. Tolkien', 'category' => 'Fantasy', 'total_copies' => 1, 'available_copies' => 1],
+            ['title' => 'Animal Farm', 'author' => 'George Orwell', 'category' => 'Political Fiction', 'total_copies' => 1, 'available_copies' => 1],
+            ['title' => 'Jane Eyre', 'author' => 'Charlotte Bronte', 'category' => 'Romance', 'total_copies' => 1, 'available_copies' => 1],
+            ['title' => 'Little Women', 'author' => 'Louisa May Alcott', 'category' => 'Classics', 'total_copies' => 1, 'available_copies' => 1],
+            ['title' => 'The Catcher in the Rye', 'author' => 'J. D. Salinger', 'category' => 'Young Adult', 'total_copies' => 1, 'available_copies' => 1],
+            ['title' => 'The Book Thief', 'author' => 'Markus Zusak', 'category' => 'Historical Fiction', 'total_copies' => 1, 'available_copies' => 1],
+            ['title' => 'The Giver', 'author' => 'Lois Lowry', 'category' => 'Dystopian', 'total_copies' => 1, 'available_copies' => 1],
+            ['title' => 'Around the World in Eighty Days', 'author' => 'Jules Verne', 'category' => 'Science Fiction', 'total_copies' => 1, 'available_copies' => 1],
         ];
 
         foreach ($books as $bookData) {
@@ -39,20 +38,15 @@ class BookSeeder extends Seeder
                 'name' => $bookData['category'],
             ]);
 
-            $book = Book::firstOrCreate(
+            Book::firstOrCreate(
                 ['title' => $bookData['title']],
                 [
                     'author' => $bookData['author'],
-                    'year' => $bookData['year'],
                     'category_id' => $category->id,
+                    'total_copies' => $bookData['total_copies'],
+                    'available_copies' => $bookData['available_copies'],
                 ]
             );
-
-            if (is_null($book->category_id)) {
-                $book->update([
-                    'category_id' => $category->id,
-                ]);
-            }
         }
     }
 }
