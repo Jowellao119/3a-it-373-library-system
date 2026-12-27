@@ -1,3 +1,4 @@
+
 <?php
 
 namespace Database\Seeders;
@@ -9,7 +10,23 @@ class CategorySeeder extends Seeder
 {
     public function run(): void
     {
-        foreach (['Fiction', 'Reference', 'Filipiniana'] as $name) {
+        foreach ([
+            'Adventure',
+            'Classics',
+            'Drama',
+            'Dystopian',
+            'Fantasy',
+            'Fiction',
+            'Filipiniana',
+            'Historical Fiction',
+            'Literary Fiction',
+            'Poetry',
+            'Political Fiction',
+            'Reference',
+            'Romance',
+            'Science Fiction',
+            'Young Adult',
+        ] as $name) {
             Category::firstOrCreate([
                 'name' => $name,
             ]);
