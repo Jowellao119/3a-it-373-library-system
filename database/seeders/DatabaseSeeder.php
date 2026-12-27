@@ -3,34 +3,35 @@
 namespace Database\Seeders;
 
 use App\Models\User;
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
-use App\Models\Book;
 
 class DatabaseSeeder extends Seeder
 {
-    use WithoutModelEvents;
-
-    /**
-     * Seed the application's database.
-     */
     public function run(): void
     {
-        // User::factory(10)->create();
+        // Create demo accounts only if they do not exist.
+        User::firstOrCreate(
+            ['email' => 'admin@example.com'],
+            [
+                'name' => 'Admin Tester',
+                'role' => 'admin',
+                'password' => bcrypt('password'),
+            ]
+        );
 
-        User::factory()->create([
-            'name' => 'Admin Tester',
-            'email' => 'admin@example.com',
-            'role' => 'admin',
+        User::firstOrCreate(
+            ['email' => 'staff@example.com'],
+            [
+                'name' => 'Staff Tester',
+                'role' => 'staff',
+                'password' => bcrypt('password'),
+            ]
+        );
+
+        // Safe sample categories and books.
+        $this->call([
+            CategorySeeder::class,
+            BookSeeder::class,
         ]);
-        User::factory()->create([
-            'name' => 'Staff Tester',
-            'email' => 'staff@example.com',
-            'role' => 'staff',
-        ]);
-
-
-        $this->call([CategorySeeder::class, BookSeeder::class]);
-        Book::factory()->count(50)->create();
     }
 }

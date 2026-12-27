@@ -1,21 +1,31 @@
-@extends('layouts.app')
+@extends('layouts.guest')
+@section('title', 'Create account')
 @section('content')
     <h1>Create an account</h1>
+    <p class="muted">New accounts start with staff access.</p>
     <form method="POST" action="{{ route('register.store') }}">
         @csrf
-        <label>Name <input type="text" name="name" value="{{ old('name') }}"></label>
-        @error('name')
-            <small>{{ $message }}</small>
-        @enderror
-        <label>Email <input type="email" name="email" value="{{ old('email') }}"></label>
-        @error('email')
-            <small>{{ $message }}</small>
-        @enderror
-        <label>Password <input type="password" name="password"></label>
-        @error('password')
-            <small>{{ $message }}</small>
-        @enderror
-        <label>Type it again <input type="password" name="password_confirmation"></label>
-        <button type="submit">Create account</button>
+        <div class="field">
+            <label for="name">Name</label>
+            <input id="name" type="text" name="name" value="{{ old('name') }}" required autofocus @error('name') aria-invalid="true" @enderror>
+            @error('name')<div class="error">{{ $message }}</div>@enderror
+        </div>
+        <div class="field">
+            <label for="email">Email</label>
+            <input id="email" type="email" name="email" value="{{ old('email') }}" required @error('email') aria-invalid="true" @enderror>
+            @error('email')<div class="error">{{ $message }}</div>@enderror
+        </div>
+        <div class="field">
+            <label for="password">Password</label>
+            <input id="password" type="password" name="password" required @error('password') aria-invalid="true" @enderror>
+            <div class="hint">At least 8 characters.</div>
+            @error('password')<div class="error">{{ $message }}</div>@enderror
+        </div>
+        <div class="field">
+            <label for="password_confirmation">Confirm password</label>
+            <input id="password_confirmation" type="password" name="password_confirmation" required>
+        </div>
+        <button type="submit" class="btn">Create account</button>
     </form>
+    <p class="auth-alt">Already registered? <a href="{{ route('login') }}">Sign in</a></p>
 @endsection
